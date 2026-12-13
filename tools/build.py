@@ -162,19 +162,19 @@ def build_assets():
 def build_specs():
     rows = spec.size_rows()
     with open(ROOT / "specs" / "size-system.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator=chr(10))
         w.writerow(["类型", "type", "安装方式", "mount", "宽 mm", "高 mm", "高度规则",
                     "中文字高 mm", "设计视距 mm", "行数"])
         for r in rows:
             w.writerow([r["type_name"], r["type"], r["mount_name"], r["mount"], r["w_mm"], r["h_mm"],
                         r["h_rule"], r["h_char_mm"], r["distance_mm"], r["lines"]])
     with open(ROOT / "specs" / "char-height.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator=chr(10))
         w.writerow(["观看距离 mm", "观看距离 m", "最小中文字高 mm", "最小英文大写高 mm", "视角基准"])
         for r in spec.CHAR_TABLE:
             w.writerow([r["distance_mm"], r["distance_m"], r["h_cjk"], r["h_en"], "17′"])
     with open(ROOT / "specs" / "materials.csv", "w", encoding="utf-8", newline="") as f:
-        w = csv.writer(f)
+        w = csv.writer(f, lineterminator=chr(10))
         w.writerow(["类型", "type", "安装方式", "mount", "面板材质", "厚度 mm", "表面处理",
                     "固定方式", "固定件", "固定点间距 mm", "安装建议"])
         for m in spec.MATERIALS:
