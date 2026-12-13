@@ -1,0 +1,692 @@
+[
+  {
+    "id": "dir-hanging-1line",
+    "type": "directional",
+    "mount": "hanging",
+    "w_mm": 900,
+    "h_mm": 120,
+    "h_char_mm": 40,
+    "distance_mm": 8000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 前台",
+        "en": "RECEPTION",
+        "arrow": "right"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 83.0,
+      "w": 792.0
+    },
+    "status_slot": null,
+    "title": "方向指引牌 吊挂 1 行"
+  },
+  {
+    "id": "dir-hanging-2line",
+    "type": "directional",
+    "mount": "hanging",
+    "w_mm": 900,
+    "h_mm": 190,
+    "h_char_mm": 40,
+    "distance_mm": 8000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 前台",
+        "en": "RECEPTION",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 路演厅",
+        "en": "AUDITORIUM",
+        "arrow": "right"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 83.0,
+      "w": 792.0
+    },
+    "status_slot": null,
+    "title": "方向指引牌 吊挂 2 行"
+  },
+  {
+    "id": "dir-hanging-3line",
+    "type": "directional",
+    "mount": "hanging",
+    "w_mm": 900,
+    "h_mm": 260,
+    "h_char_mm": 40,
+    "distance_mm": 8000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 前台",
+        "en": "RECEPTION",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 路演厅",
+        "en": "AUDITORIUM",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 茶水间",
+        "en": "PANTRY",
+        "arrow": "up"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 83.0,
+      "w": 792.0
+    },
+    "status_slot": null,
+    "title": "方向指引牌 吊挂 3 行"
+  },
+  {
+    "id": "dir-hanging-4line",
+    "type": "directional",
+    "mount": "hanging",
+    "w_mm": 900,
+    "h_mm": 330,
+    "h_char_mm": 40,
+    "distance_mm": 8000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 前台",
+        "en": "RECEPTION",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 路演厅",
+        "en": "AUDITORIUM",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 茶水间",
+        "en": "PANTRY",
+        "arrow": "up"
+      },
+      {
+        "zh": "F3 会议室",
+        "en": "MEETING ROOM",
+        "arrow": "up"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 83.0,
+      "w": 792.0
+    },
+    "status_slot": null,
+    "title": "方向指引牌 吊挂 4 行"
+  },
+  {
+    "id": "dir-hanging-5line",
+    "type": "directional",
+    "mount": "hanging",
+    "w_mm": 900,
+    "h_mm": 400,
+    "h_char_mm": 40,
+    "distance_mm": 8000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 前台",
+        "en": "RECEPTION",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 路演厅",
+        "en": "AUDITORIUM",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 茶水间",
+        "en": "PANTRY",
+        "arrow": "up"
+      },
+      {
+        "zh": "F3 会议室",
+        "en": "MEETING ROOM",
+        "arrow": "up"
+      },
+      {
+        "zh": "F3 会员活动区",
+        "en": "MEMBER ACTIVITY",
+        "arrow": "up-right"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 83.0,
+      "w": 792.0
+    },
+    "status_slot": null,
+    "title": "方向指引牌 吊挂 5 行"
+  },
+  {
+    "id": "dir-wall-1line",
+    "type": "directional",
+    "mount": "wall",
+    "w_mm": 600,
+    "h_mm": 86,
+    "h_char_mm": 20,
+    "distance_mm": 4000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 访客等候区",
+        "en": "VISITOR WAITING",
+        "arrow": "right"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 54.0,
+      "w": 521.0
+    },
+    "status_slot": null,
+    "title": "方向指引牌 挂墙 1 行"
+  },
+  {
+    "id": "dir-wall-2line",
+    "type": "directional",
+    "mount": "wall",
+    "w_mm": 600,
+    "h_mm": 122,
+    "h_char_mm": 20,
+    "distance_mm": 4000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 访客等候区",
+        "en": "VISITOR WAITING",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 电话间",
+        "en": "PHONE ROOM",
+        "arrow": "right"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 54.0,
+      "w": 521.0
+    },
+    "status_slot": null,
+    "title": "方向指引牌 挂墙 2 行"
+  },
+  {
+    "id": "dir-wall-3line",
+    "type": "directional",
+    "mount": "wall",
+    "w_mm": 600,
+    "h_mm": 158,
+    "h_char_mm": 20,
+    "distance_mm": 4000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 访客等候区",
+        "en": "VISITOR WAITING",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 电话间",
+        "en": "PHONE ROOM",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 打印区",
+        "en": "PRINT AREA",
+        "arrow": "up"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 54.0,
+      "w": 521.0
+    },
+    "status_slot": null,
+    "title": "方向指引牌 挂墙 3 行"
+  },
+  {
+    "id": "dir-wall-4line",
+    "type": "directional",
+    "mount": "wall",
+    "w_mm": 600,
+    "h_mm": 194,
+    "h_char_mm": 20,
+    "distance_mm": 4000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 访客等候区",
+        "en": "VISITOR WAITING",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 电话间",
+        "en": "PHONE ROOM",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 打印区",
+        "en": "PRINT AREA",
+        "arrow": "up"
+      },
+      {
+        "zh": "F3 储物柜",
+        "en": "LOCKERS",
+        "arrow": "up"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 54.0,
+      "w": 521.0
+    },
+    "status_slot": null,
+    "title": "方向指引牌 挂墙 4 行"
+  },
+  {
+    "id": "dir-wall-5line",
+    "type": "directional",
+    "mount": "wall",
+    "w_mm": 600,
+    "h_mm": 230,
+    "h_char_mm": 20,
+    "distance_mm": 4000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 访客等候区",
+        "en": "VISITOR WAITING",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 电话间",
+        "en": "PHONE ROOM",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 打印区",
+        "en": "PRINT AREA",
+        "arrow": "up"
+      },
+      {
+        "zh": "F3 储物柜",
+        "en": "LOCKERS",
+        "arrow": "up"
+      },
+      {
+        "zh": "F3 母婴室",
+        "en": "NURSERY",
+        "arrow": "left"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 54.0,
+      "w": 521.0
+    },
+    "status_slot": null,
+    "title": "方向指引牌 挂墙 5 行"
+  },
+  {
+    "id": "dir-floor-1line",
+    "type": "directional",
+    "mount": "floor",
+    "w_mm": 1200,
+    "h_mm": 212,
+    "h_char_mm": 75,
+    "distance_mm": 15000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 前台",
+        "en": "RECEPTION",
+        "arrow": "right"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 148.75,
+      "w": 1011.25
+    },
+    "status_slot": null,
+    "title": "方向指引牌 立地 1 行"
+  },
+  {
+    "id": "dir-floor-2line",
+    "type": "directional",
+    "mount": "floor",
+    "w_mm": 1200,
+    "h_mm": 344,
+    "h_char_mm": 75,
+    "distance_mm": 15000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 前台",
+        "en": "RECEPTION",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 路演厅",
+        "en": "AUDITORIUM",
+        "arrow": "up"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 148.75,
+      "w": 1011.25
+    },
+    "status_slot": null,
+    "title": "方向指引牌 立地 2 行"
+  },
+  {
+    "id": "dir-floor-3line",
+    "type": "directional",
+    "mount": "floor",
+    "w_mm": 1200,
+    "h_mm": 476,
+    "h_char_mm": 75,
+    "distance_mm": 15000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 前台",
+        "en": "RECEPTION",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 路演厅",
+        "en": "AUDITORIUM",
+        "arrow": "up"
+      },
+      {
+        "zh": "F3 会议室",
+        "en": "MEETING ROOM",
+        "arrow": "up"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 148.75,
+      "w": 1011.25
+    },
+    "status_slot": null,
+    "title": "方向指引牌 立地 3 行"
+  },
+  {
+    "id": "dir-floor-4line",
+    "type": "directional",
+    "mount": "floor",
+    "w_mm": 1200,
+    "h_mm": 608,
+    "h_char_mm": 75,
+    "distance_mm": 15000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 前台",
+        "en": "RECEPTION",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 路演厅",
+        "en": "AUDITORIUM",
+        "arrow": "up"
+      },
+      {
+        "zh": "F3 会议室",
+        "en": "MEETING ROOM",
+        "arrow": "up"
+      },
+      {
+        "zh": "F3 会员活动区",
+        "en": "MEMBER ACTIVITY",
+        "arrow": "up-right"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 148.75,
+      "w": 1011.25
+    },
+    "status_slot": null,
+    "title": "方向指引牌 立地 4 行"
+  },
+  {
+    "id": "dir-floor-5line",
+    "type": "directional",
+    "mount": "floor",
+    "w_mm": 1200,
+    "h_mm": 740,
+    "h_char_mm": 75,
+    "distance_mm": 15000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [
+      {
+        "zh": "F1 前台",
+        "en": "RECEPTION",
+        "arrow": "right"
+      },
+      {
+        "zh": "F2 路演厅",
+        "en": "AUDITORIUM",
+        "arrow": "up"
+      },
+      {
+        "zh": "F3 会议室",
+        "en": "MEETING ROOM",
+        "arrow": "up"
+      },
+      {
+        "zh": "F3 会员活动区",
+        "en": "MEMBER ACTIVITY",
+        "arrow": "up-right"
+      },
+      {
+        "zh": "F2 茶水间",
+        "en": "PANTRY",
+        "arrow": "left"
+      }
+    ],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 148.75,
+      "w": 1011.25
+    },
+    "status_slot": null,
+    "title": "方向指引牌 立地 5 行"
+  },
+  {
+    "id": "function-wall-pantry",
+    "type": "function",
+    "mount": "wall",
+    "w_mm": 600,
+    "h_mm": 200,
+    "h_char_mm": 20,
+    "distance_mm": 2000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [],
+    "code": "F2-B-07",
+    "capacity": "容纳 10 人",
+    "text_zone": {
+      "x": 126.0,
+      "w": 444.0
+    },
+    "status_slot": null,
+    "title": "功能区门牌 挂墙 600×200"
+  },
+  {
+    "id": "function-decal-lockers",
+    "type": "function",
+    "mount": "decal",
+    "w_mm": 300,
+    "h_mm": 120,
+    "h_char_mm": 10,
+    "distance_mm": 1500,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [],
+    "code": "F2-B-11",
+    "capacity": "容纳 24 人",
+    "text_zone": {
+      "x": 66.0,
+      "w": 218.0
+    },
+    "status_slot": null,
+    "title": "功能区门牌 贴门 300×120"
+  },
+  {
+    "id": "meeting-wall-a02",
+    "type": "meeting",
+    "mount": "wall",
+    "w_mm": 500,
+    "h_mm": 180,
+    "h_char_mm": 15,
+    "distance_mm": 2500,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [],
+    "code": "F3-A-02",
+    "capacity": "容纳 12 人",
+    "text_zone": {
+      "x": 115.0,
+      "w": 355.0
+    },
+    "status_slot": {
+      "x": 380,
+      "y": 65.0,
+      "w": 90,
+      "h": 50
+    },
+    "title": "会议室门牌 挂墙 500×180"
+  },
+  {
+    "id": "meeting-decal-a03",
+    "type": "meeting",
+    "mount": "decal",
+    "w_mm": 420,
+    "h_mm": 150,
+    "h_char_mm": 10,
+    "distance_mm": 1500,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [],
+    "code": "F3-A-03",
+    "capacity": "容纳 8 人",
+    "text_zone": {
+      "x": 92.0,
+      "w": 298.0
+    },
+    "status_slot": {
+      "x": 300,
+      "y": 50.0,
+      "w": 90,
+      "h": 50
+    },
+    "title": "会议室门牌 贴门 420×150"
+  },
+  {
+    "id": "notice-decal-nosmoking",
+    "type": "notice",
+    "mount": "decal",
+    "w_mm": 300,
+    "h_mm": 100,
+    "h_char_mm": 10,
+    "distance_mm": 1500,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 51.0,
+      "w": 229.0
+    },
+    "status_slot": null,
+    "title": "提示牌 贴门 300×100"
+  },
+  {
+    "id": "notice-wall-noseat",
+    "type": "notice",
+    "mount": "wall",
+    "w_mm": 400,
+    "h_mm": 150,
+    "h_char_mm": 20,
+    "distance_mm": 2000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 92.0,
+      "w": 278.0
+    },
+    "status_slot": null,
+    "title": "提示牌 挂墙 400×150"
+  },
+  {
+    "id": "notice-floor-quiet",
+    "type": "notice",
+    "mount": "floor",
+    "w_mm": 300,
+    "h_mm": 600,
+    "h_char_mm": 30,
+    "distance_mm": 6000,
+    "scale": "1:10",
+    "unit": "mm",
+    "lines": [],
+    "code": null,
+    "capacity": null,
+    "text_zone": {
+      "x": 113.0,
+      "w": 167.0
+    },
+    "status_slot": null,
+    "title": "提示牌 立地 300×600"
+  }
+]

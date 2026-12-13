@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="320" viewBox="0 0 360 320">
+<rect x="0" y="0" width="360" height="320" fill="#FFFFFF"/>
+<text x="6" y="12" font-family="Noto Sans SC" font-size="7" font-weight="700" fill="#1F2A44">图标总表 · 27 个 · 24×24 栅格 · 线宽 2</text>
+<g transform="translate(12 24) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="2.5" width="4" height="19" rx="1"/><path d="M7.5 12 H20.5"/><path d="M17.5 9 L20.5 12 L17.5 15"/></g></g>
+<text x="8" y="71" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">入口</text>
+<text x="8" y="77" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">ENTRANCE</text>
+<g transform="translate(72 24) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="12.5" width="19" height="3.5" rx="1"/><circle cx="12" cy="6" r="2.4"/><path d="M7 12.5 V11.4 A5 5 0 0 1 17 11.4 V12.5"/></g></g>
+<text x="68" y="71" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">前台</text>
+<text x="68" y="77" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">RECEPTION</text>
+<g transform="translate(132 24) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="9" width="18" height="6" rx="1.5"/><circle cx="7" cy="5.5" r="1.5"/><circle cx="12" cy="5.5" r="1.5"/><circle cx="17" cy="5.5" r="1.5"/><circle cx="7" cy="18.5" r="1.5"/><circle cx="12" cy="18.5" r="1.5"/><circle cx="17" cy="18.5" r="1.5"/></g></g>
+<text x="128" y="71" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">会议室</text>
+<text x="128" y="77" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">MEETING ROOM</text>
+<g transform="translate(192 24) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="10" rx="1"/><path d="M10.5 7 L15 9.5 L10.5 12 Z"/><rect x="4.5" y="16.5" width="4" height="3.5" rx="1"/><rect x="10" y="16.5" width="4" height="3.5" rx="1"/><rect x="15.5" y="16.5" width="4" height="3.5" rx="1"/></g></g>
+<text x="188" y="71" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">路演厅</text>
+<text x="188" y="77" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">AUDITORIUM</text>
+<g transform="translate(252 24) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2"/><circle cx="12" cy="9" r="2.2"/><path d="M8.5 16.5 V15.6 A3.5 3.5 0 0 1 15.5 15.6 V16.5"/></g></g>
+<text x="248" y="71" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">电话间</text>
+<text x="248" y="77" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">PHONE ROOM</text>
+<g transform="translate(312 24) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9 H15 V14 A5 5 0 0 1 5 14 Z"/><path d="M15 10.5 H16.6 A2.7 2.7 0 0 1 16.6 15.9 H15"/><path d="M8 6.5 V4"/><path d="M12 6.5 V3.5"/></g></g>
+<text x="308" y="71" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">茶水间</text>
+<text x="308" y="77" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">PANTRY</text>
+<g transform="translate(12 84) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 6.5 V13"/><path d="M8 9.5 H16"/><path d="M12 13 L8.5 20"/><path d="M12 13 L15.5 20"/></g></g>
+<text x="8" y="131" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">洗手间（男）</text>
+<text x="8" y="137" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">RESTROOM (MEN)</text>
+<g transform="translate(72 84) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 6.5 V9.5"/><path d="M8 9.5 H16 L18 17 H6 Z"/><path d="M10 17 V20"/><path d="M14 17 V20"/></g></g>
+<text x="68" y="131" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">洗手间（女）</text>
+<text x="68" y="137" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">RESTROOM (WOMEN)</text>
+<g transform="translate(132 84) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11.5" cy="4.2" r="1.9"/><path d="M11.5 6.1 V11.6"/><path d="M7.6 9 H14.4"/><circle cx="11.5" cy="16.8" r="4.3"/><path d="M11.5 11.6 L15.2 14.8"/></g></g>
+<text x="128" y="131" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">无障碍洗手间</text>
+<text x="128" y="137" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">ACCESSIBLE RESTROOM</text>
+<g transform="translate(192 84) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2.5 H13 V4.5 H11 Z"/><rect x="9.5" y="4.5" width="5" height="14.5" rx="1.5"/><path d="M10.5 9 H13.5"/><path d="M10.5 11.5 H13.5"/><path d="M10.5 14 H13.5"/></g></g>
+<text x="188" y="131" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">母婴室</text>
+<text x="188" y="137" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">NURSERY</text>
+<g transform="translate(252 84) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 11 V6"/><path d="M9.5 8.5 L12 6 L14.5 8.5"/><path d="M12 13 V18"/><path d="M9.5 15.5 L12 18 L14.5 15.5"/></g></g>
+<text x="248" y="131" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">电梯</text>
+<text x="248" y="137" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">LIFT</text>
+<g transform="translate(312 84) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20 H7 V16 H11 V12 H15 V8 H21"/></g></g>
+<text x="308" y="131" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">楼梯</text>
+<text x="308" y="137" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">STAIRS</text>
+<g transform="translate(12 144) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="16.5" y="2.5" width="5" height="19" rx="0.5"/><circle cx="7" cy="4.6" r="1.8"/><path d="M7.6 6.4 L8.8 11.4"/><path d="M7.8 7.8 L11.6 7"/><path d="M7.8 8.2 L4.8 10.2"/><path d="M8.8 11.4 L11.6 14.6 L12.6 18.6"/><path d="M8.8 11.4 L6 14.8 L4.6 18.6"/></g></g>
+<text x="8" y="191" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">安全出口</text>
+<text x="8" y="197" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">EMERGENCY EXIT</text>
+<g transform="translate(72 144) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="9" width="17" height="8" rx="1.5"/><rect x="7" y="4.5" width="10" height="4.5" rx="0.5"/><path d="M7.5 14 H16.5"/><circle cx="17.5" cy="11.5" r="0.8"/></g></g>
+<text x="68" y="191" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">打印区</text>
+<text x="68" y="197" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">PRINT AREA</text>
+<g transform="translate(132 144) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3 V21"/><path d="M8.6 12 H10"/><path d="M14 12 H15.4"/><path d="M6.5 6.5 H9.5"/><path d="M14.5 6.5 H17.5"/></g></g>
+<text x="128" y="191" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">储物柜</text>
+<text x="128" y="197" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">LOCKERS</text>
+<g transform="translate(192 144) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 10 V7.5 A2.5 2.5 0 0 1 9 5 H15 A2.5 2.5 0 0 1 17.5 7.5 V10"/><rect x="4" y="10" width="16" height="5.5" rx="1.5"/><path d="M7 15.5 V19"/><path d="M17 15.5 V19"/></g></g>
+<text x="188" y="191" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">休息区</text>
+<text x="188" y="197" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">LOUNGE</text>
+<g transform="translate(252 144) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="8" r="2"/><path d="M4 18 V16.5 A3.5 3.5 0 0 1 11 16.5 V18"/><circle cx="16.5" cy="8" r="2"/><path d="M13 18 V16.5 A3.5 3.5 0 0 1 20 16.5 V18"/><path d="M12 3.2 L13.6 5.6 L12 8 L10.4 5.6 Z"/></g></g>
+<text x="248" y="191" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">会员活动区</text>
+<text x="248" y="197" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">MEMBER ACTIVITY</text>
+<g transform="translate(312 144) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="13" width="11" height="3" rx="1"/><path d="M4 16 V8.5"/><path d="M5.5 16 V19.5"/><path d="M13.5 16 V19.5"/><circle cx="18.6" cy="7" r="2.6"/><path d="M18.6 5.9 V7"/><path d="M18.6 7 H19.6"/></g></g>
+<text x="308" y="191" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">访客等候区</text>
+<text x="308" y="197" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">VISITOR WAITING</text>
+<g transform="translate(12 204) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="1"/><path d="M4 8 L7.5 4.5 H16.5 L20 8"/><path d="M12 8 V20"/></g></g>
+<text x="8" y="251" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">快递收发</text>
+<text x="8" y="257" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">PARCEL</text>
+<g transform="translate(72 204) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M6.8 12 H15.2"/><path d="M15.2 12 H15.2"/><path d="M16.6 10.4 A1.7 1.7 0 0 1 16.6 13.6"/><path d="M5.6 5.6 L18.4 18.4"/></g></g>
+<text x="68" y="251" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">禁烟</text>
+<text x="68" y="257" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">NO SMOKING</text>
+<g transform="translate(132 204) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10 A10.6 10.6 0 0 1 19.5 10"/><path d="M7.8 13.4 A6.2 6.2 0 0 1 16.2 13.4"/><path d="M10.3 16.2 A2.8 2.8 0 0 1 13.7 16.2"/><circle cx="12" cy="19" r="1.3"/></g></g>
+<text x="128" y="251" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">无线网络</text>
+<text x="128" y="257" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">WI-FI</text>
+<g transform="translate(192 204) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="7" width="11" height="10" rx="2"/><path d="M16 10.5 H18 V13.5 H16"/><path d="M12.3 8.8 L9.5 12.3 H12.6 L10.4 15.4"/></g></g>
+<text x="188" y="251" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">充电</text>
+<text x="188" y="257" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">CHARGING</text>
+<g transform="translate(252 204) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="2.5" rx="1"/><path d="M9.5 5.5 V4 H14.5 V5.5"/><path d="M6 8 V17.5 A2.5 2.5 0 0 0 8.5 20 H15.5 A2.5 2.5 0 0 0 18 17.5 V8"/><path d="M10 11 V16"/><path d="M14 11 V16"/></g></g>
+<text x="248" y="251" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">垃圾分类</text>
+<text x="248" y="257" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">WASTE SORTING</text>
+<g transform="translate(312 204) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 H7 L12 6 V18 L7 14 H4 Z"/><path d="M15 9 A4.2 4.2 0 0 1 15 15"/><path d="M17.5 6.5 A7.7 7.7 0 0 1 17.5 17.5"/><path d="M3.5 3.5 L20.5 20.5"/></g></g>
+<text x="308" y="251" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">安静区</text>
+<text x="308" y="257" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">QUIET ZONE</text>
+<g transform="translate(12 264) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9 6.5 V13.5"/><path d="M9 9.5 H14 A1.5 1.5 0 0 1 15.5 11 V13.5"/><path d="M11 13.5 V17"/><path d="M5.6 5.6 L18.4 18.4"/></g></g>
+<text x="8" y="311" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">请勿占座</text>
+<text x="8" y="317" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">NO SEAT HOLDING</text>
+<g transform="translate(72 264) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="8" r="1.1"/><path d="M12 11 V16.5"/></g></g>
+<text x="68" y="311" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">问询</text>
+<text x="68" y="317" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">INFORMATION</text>
+<g transform="translate(132 264) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M12 9.5 V16.5"/><path d="M8.5 13 H15.5"/><path d="M9 6 V4 H15 V6"/></g></g>
+<text x="128" y="311" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">急救</text>
+<text x="128" y="317" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">FIRST AID</text>
+</svg>

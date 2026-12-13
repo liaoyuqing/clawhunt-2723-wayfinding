@@ -1,0 +1,43 @@
+会员空间导视系统 · 校验报告
+python 3.11.9
+
+PASS  AC1.1    图标数 27 个（要求 ≥ 24）
+PASS  AC1.2    图标文件名唯一：27/27
+PASS  AC2.1    指示牌类型 4 类：directional/function/meeting/notice
+PASS  AC2.2    方向指引牌实例 15 个（3 安装 × 1–5 行）
+PASS  AC2.3    行数覆盖 [1, 2, 3, 4, 5]
+PASS  AC1.3    24 个图标栅格统一 24×24、viewBox 0 0 24 24（异常 0）
+PASS  AC1.4    全部图标线宽取值集合 ['2']，端点/转角 round（异常 0）
+PASS  AC1.5    图标均为单色描边、无填充（异常 0）
+PASS  AC1.6    图标墨迹全部落在 24 栅格内（1 mm 安全边），异常 无
+PASS  AC1.7    图标总表含 55 条中英文标签（≥ 54）
+PASS  AC2.4    牌面引用的图标全部存在（缺失 0）
+PASS  AC2.5    22 个牌面均含可编辑 <text> 元素（共 136 条，Noto 字体 136 条）
+PASS  AC2.6    全部文本使用随仓库字体 Noto Sans SC（136/136）
+PASS  AC2.7    1–5 行方向牌的中文行数与 data-lines 一致（异常 无）
+PASS  AC2.8    功能区门牌容纳人数：function-wall-pantry=10人, function-decal-lockers=24人
+PASS  AC2.9    会议室门牌含 90×50 mm 虚线状态卡位与容纳人数（异常 无）
+PASS  AC2.10   全部 22 个牌面无文字溢出（越界 0 处）
+PASS  AC3.1    字高对照表 7 个观看距离（要求 ≥ 3）
+PASS  AC3.2    字高按 h = ceil(D·tan17′/5)·5 独立复算一致，英文 = 0.6h（异常 无）
+PASS  AC3.3    视距与字高严格递增：1500 → 10 mm
+PASS  AC3.4    22 个牌面字高均 ≥ 其设计视距的最小字高（不足 0）
+PASS  AC4.1    区域/房间编号 4 个均为 F<层>-<分区>-<序号> 且唯一：['F2-B-07', 'F2-B-11', 'F3-A-02', 'F3-A-03']
+PASS  AC4.2    牌面文案无客户/品牌/联系方式（命中 无）
+PASS  AC4.3    中文文案字符集仅汉字/数字/空格/连字符（异常 无）
+PASS  AC5.1    尺寸标注图 4 张（4 类各 1 张）
+PASS  AC5.2    标注值 = 对应标注线长度（±0.6 mm），比例 ['1:10']，异常 无
+PASS  AC5.3    材质与安装建议 10 行（≥ 8）
+PASS  AC5.4    材质表覆盖四种安装基准：['decal', 'floor', 'hanging', 'wall']
+PASS  AC5.5    厚度均 > 0；挂墙/吊挂固定点间距 [300, 400, 600] mm
+PASS  AC5.6    尺寸体系 16 行 = 4 类 × 4 安装
+PASS  AC5.7    全部实例类型均出现在尺寸体系表中
+PASS  AC6.1    1:1 印刷 PDF 22 个（= 实例数 22）
+PASS  AC6.2    页面 = 版面 + 2×3 mm 出血，TrimBox 内缩 3 mm，BleedBox = MediaBox（异常 无）
+PASS  AC6.3    300 dpi 取证图象素与出血尺寸吻合（±2 px），实测 ≥ 298 dpi（异常 无）
+PASS  AC6.4    印刷 PDF 内嵌字体且文字可提取（缺字体 0 / 无文字 0）
+PASS  AC6.5    合订印刷本 22 页
+PASS  AC7.1    DOCX：段落 25 / 表格 4 / 图片 6
+PASS  AC7.2    A4 设计手册 7 页，首页宽 595.3 pt
+
+38 PASS / 0 FAIL

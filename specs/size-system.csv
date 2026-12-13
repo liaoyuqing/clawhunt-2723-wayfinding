@@ -1,0 +1,17 @@
+类型,type,安装方式,mount,宽 mm,高 mm,高度规则,中文字高 mm,设计视距 mm,行数
+方向指引牌,directional,吊挂,hanging,900,120–400,H = 50 + 70 × 行数,40,8000,1–5
+方向指引牌,directional,挂墙,wall,600,86–230,H = 50 + 36 × 行数,20,4000,1–5
+方向指引牌,directional,立地,floor,1200,212–740,H = 80 + 132 × 行数,75,15000,1–5
+方向指引牌,directional,贴门,decal,,,不适用,,,
+功能区门牌,function,吊挂,hanging,,,不适用,,,
+功能区门牌,function,挂墙,wall,600,200,固定幅面,20,2000,1
+功能区门牌,function,立地,floor,,,不适用,,,
+功能区门牌,function,贴门,decal,300,120,固定幅面,10,1500,1
+会议室门牌,meeting,吊挂,hanging,,,不适用,,,
+会议室门牌,meeting,挂墙,wall,500,180,固定幅面,15,2500,1
+会议室门牌,meeting,立地,floor,,,不适用,,,
+会议室门牌,meeting,贴门,decal,420,150,固定幅面,10,1500,1
+提示牌,notice,吊挂,hanging,,,不适用,,,
+提示牌,notice,挂墙,wall,400,150,固定幅面,20,2000,1
+提示牌,notice,立地,floor,300,600,固定幅面,30,6000,1
+提示牌,notice,贴门,decal,300,100,固定幅面,10,1500,1
