@@ -38,6 +38,7 @@ def stack(tiles, path, width=None):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     rast("icons/icon-grid.svg", 2400).save(OUT / "icons-proof.png")
+    rast("icons/icon-grid.svg", 2160).save(OUT / "icon-grid-proof.png")
     rast("icons/icon-sheet.svg", 2200).save(OUT / "icon-sheet-proof.png")
     signs = ["dir-hanging-3line", "dir-floor-3line", "function-wall-pantry",
              "meeting-wall-a02", "notice-wall-noseat", "notice-floor-quiet"]

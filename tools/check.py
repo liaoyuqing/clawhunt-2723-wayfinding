@@ -66,6 +66,38 @@ def load(path):
     return path.read_text(encoding="utf-8")
 
 
+def path_segments(d):
+    """独立解析绝对坐标的 M/L/H/V 折线（线形图标只用这几种命令）→ [(起点, 终点), ...]。"""
+    toks = re.findall(r"[MLHV]|-?\d+(?:\.\d+)?", d)
+    segs, i, cmd, cur = [], 0, None, None
+    while i < len(toks):
+        if toks[i] in ("M", "L", "H", "V"):
+            cmd = toks[i]
+            i += 1
+        if cmd == "M":
+            cur = (float(toks[i]), float(toks[i + 1]))
+            i += 2
+            cmd = "L"
+        elif cmd == "L":
+            nxt = (float(toks[i]), float(toks[i + 1]))
+            i += 2
+            segs.append((cur, nxt))
+            cur = nxt
+        elif cmd == "H":
+            nxt = (float(toks[i]), cur[1])
+            i += 1
+            segs.append((cur, nxt))
+            cur = nxt
+        elif cmd == "V":
+            nxt = (cur[0], float(toks[i]))
+            i += 1
+            segs.append((cur, nxt))
+            cur = nxt
+        else:
+            raise ValueError("unsupported path command %r in %r" % (cmd, d))
+    return segs
+
+
 def main():
     inst_path = ROOT / "signs" / "instances.json"
     insts = json.loads(load(inst_path))
@@ -133,6 +165,71 @@ def main():
     sheet = load(ROOT / "icons" / "icon-sheet.svg")
     ok(sheet.count("<text") >= 2 * len(names), "AC1.7",
        "图标总表含 %d 条中英文标签（≥ %d）" % (sheet.count("<text"), 2 * len(names)))
+
+    # ---------------------------------------------------------------- B2 返修 1：无障碍图标
+    # 独立读 restroom-accessible.svg 的圆与折线，验证通用轮椅人形侧影的特征，而非比对源码字符串。
+    acc_path = ROOT / "icons" / "restroom-accessible.svg"
+    acc_txt = load(acc_path)
+    acc_root = svg(acc_path)
+    circ = [(float(e.get("cx")), float(e.get("cy")), float(e.get("r")))
+            for e in acc_root.iter(SVG_NS + "circle")]
+    segs = []
+    for e in acc_root.iter(SVG_NS + "path"):
+        segs += path_segments(e.get("d"))
+    old_frag = '<circle cx="11.5" cy="4.2" r="1.9"/>'   # 旧图：正面人形 + 下方完整圆环
+    a_ok = False
+    a_notes = []
+    if circ and segs:
+        head = min(circ, key=lambda c: c[1])
+        big = max(circ, key=lambda c: c[2])
+        hub = [c for c in circ if abs(c[0] - big[0]) < 0.01 and abs(c[1] - big[1]) < 0.01
+               and c[2] <= 1.2]
+        caster = [c for c in circ if c[0] > big[0] + 5 and c[1] > big[1] and c[2] < big[2] / 2.0]
+        hip = (big[0], big[1] - big[2])
+
+        def eq(a, b):
+            return abs(a[0] - b[0]) < 0.011 and abs(a[1] - b[1]) < 0.011
+
+        torso = [s for s in segs if eq(s[0], hip) and s[1][1] <= hip[1] - 3 and s[1][0] >= hip[0] + 0.5]
+        seat = [s for s in segs if abs(s[0][1] - hip[1]) < 0.011 and abs(s[1][1] - hip[1]) < 0.011
+                and eq(s[0], hip) and s[1][0] >= hip[0] + 4]
+        shin, foot = [], []
+        if seat:
+            knee = seat[0][1]
+            shin = [s for s in segs if eq(s[0], knee) and abs(s[1][0] - knee[0]) < 0.011
+                    and s[1][1] >= knee[1] + 3]
+            if shin:
+                foot_pt = shin[0][1]
+                foot = [s for s in segs if abs(s[0][1] - foot_pt[1]) < 0.011
+                        and abs(s[1][1] - foot_pt[1]) < 0.011
+                        and min(s[0][0], s[1][0]) <= foot_pt[0] <= max(s[0][0], s[1][0])
+                        and max(s[0][0], s[1][0]) >= foot_pt[0] + 2]
+        if head and big and hub and caster and torso and seat and shin and foot:
+            c = caster[0]
+            gap_leg = shin[0][0][0] - (big[0] + big[2]) - 2.0     # 小腿右缘墨迹 − 大轮右缘墨迹
+            gap_foot = c[1] - c[2] - foot[0][1][1] - 2.0         # 小轮上缘墨迹 − 脚踏下缘墨迹
+            a_ok = (head[1] + head[2] < big[1] - big[2]          # 头在大轮之上
+                    and head[0] > big[0] + 2                      # 头位于轮心前方（面朝右）
+                    and c[0] > big[0] + big[2]                    # 前小轮在大轮前方
+                    and gap_leg >= 0.3 and gap_foot >= 0.3)       # 轮腿、脚踏/小轮互不粘连
+            a_notes = ["头 r%.2f(%.2f,%.2f)" % (head[2], head[0], head[1]),
+                       "大轮 r%.2f" % big[2], "轮毂 r%.2f" % hub[0][2], "小轮 r%.2f" % c[2],
+                       "前倾躯干／水平大腿／竖直小腿／水平脚踏连续",
+                       "腿-大轮净距 %.2f" % gap_leg, "脚踏-小轮净距 %.2f" % gap_foot]
+    ok(a_ok, "AC1.8", "无障碍图标为侧视轮椅人形：%s"
+       % ("；".join(a_notes) if a_ok else "几何不成立或缺少部件"))
+
+    # 更新后的图标必须原样进入总表与 9 列栅格矩阵；旧正面图元不得残留在任何导出里。
+    body = re.search(r'<g fill="none"[^>]*>.*?</g>', acc_txt, re.S)
+    embeds = []
+    if body:
+        embeds = [load(ROOT / rel).count(body.group(0)) for rel in
+                  ("icons/icon-sheet.svg", "icons/icon-grid.svg")]
+    stale_icons = [rel for rel in ("icons/restroom-accessible.svg", "icons/icon-sheet.svg",
+                                   "icons/icon-grid.svg") if old_frag in load(ROOT / rel)]
+    ok(bool(body) and embeds == [1, 1] and not stale_icons, "AC1.9",
+       "更新后的无障碍图形已原样嵌入总表与栅格矩阵（份数 %s，各应为 1；旧正面图元残留 %d）"
+       % (embeds or "无法提取", len(stale_icons)))
 
     # ---------------------------------------------------------------- C 指示牌
     missing_icon = []
@@ -203,6 +300,14 @@ def main():
                 overflow.append("%s:%s(%.1f..%.1f / W=%.0f)" % (i["id"], s[:8], x0, x0 + wmm, W))
     ok(not overflow, "AC2.10", "全部 %d 个牌面无文字溢出（越界 %d 处）%s"
        % (len(insts), len(overflow), (" 例：" + overflow[0]) if overflow else ""))
+
+    # 返修 1 影响面：实例登记表没有牌面引用无障碍图标（所以无需改动牌面）；仍全量复检旧图元残留。
+    acc_users = [i["id"] for i in insts if i.get("icon") == "restroom-accessible"]
+    panel_files = list((ROOT / "signs" / "svg").glob("*.svg")) + list((ROOT / "signs" / "annotated").glob("*.svg"))
+    stale_panels = [p.name for p in panel_files if old_frag in load(p)]
+    ok(not acc_users and not stale_panels, "AC2.11",
+       "牌面实例引用 restroom-accessible 的 %d 个；%d 个牌面/标注 SVG 复检旧正面图元残留 %d"
+       % (len(acc_users), len(panel_files), len(stale_panels)))
 
     # ---------------------------------------------------------------- D 字高表
     rows = list(csv.DictReader(open(ROOT / "specs" / "char-height.csv", encoding="utf-8")))

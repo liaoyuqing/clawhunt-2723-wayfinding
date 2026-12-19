@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" data-icon="restroom-accessible" role="img" aria-label="无障碍洗手间 / ACCESSIBLE RESTROOM">
 <title>无障碍洗手间 / ACCESSIBLE RESTROOM</title>
-<g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11.5" cy="4.2" r="1.9"/><path d="M11.5 6.1 V11.6"/><path d="M7.6 9 H14.4"/><circle cx="11.5" cy="16.8" r="4.3"/><path d="M11.5 11.6 L15.2 14.8"/></g>
+<g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.6" cy="16.1" r="4.8"/><circle cx="9.6" cy="16.1" r="0.9"/><circle cx="19.2" cy="19.6" r="1.6"/><circle cx="12.9" cy="3.95" r="1.85"/><path d="M9.6 11.3 L11.8 6.1"/><path d="M9.6 11.3 H16.8 V15.5 M15.8 15.5 H20"/></g>
 </svg>

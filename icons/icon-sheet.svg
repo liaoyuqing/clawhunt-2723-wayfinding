@@ -26,7 +26,7 @@
 <g transform="translate(72 84) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 6.5 V9.5"/><path d="M8 9.5 H16 L18 17 H6 Z"/><path d="M10 17 V20"/><path d="M14 17 V20"/></g></g>
 <text x="68" y="131" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">洗手间（女）</text>
 <text x="68" y="137" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">RESTROOM (WOMEN)</text>
-<g transform="translate(132 84) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11.5" cy="4.2" r="1.9"/><path d="M11.5 6.1 V11.6"/><path d="M7.6 9 H14.4"/><circle cx="11.5" cy="16.8" r="4.3"/><path d="M11.5 11.6 L15.2 14.8"/></g></g>
+<g transform="translate(132 84) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.6" cy="16.1" r="4.8"/><circle cx="9.6" cy="16.1" r="0.9"/><circle cx="19.2" cy="19.6" r="1.6"/><circle cx="12.9" cy="3.95" r="1.85"/><path d="M9.6 11.3 L11.8 6.1"/><path d="M9.6 11.3 H16.8 V15.5 M15.8 15.5 H20"/></g></g>
 <text x="128" y="131" font-family="Noto Sans SC" font-size="4.2" fill="#1F2A44">无障碍洗手间</text>
 <text x="128" y="137" font-family="Noto Sans SC" font-size="3.2" fill="#7A8296">ACCESSIBLE RESTROOM</text>
 <g transform="translate(192 84) scale(1.5)"><g fill="none" stroke="#1F2A44" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2.5 H13 V4.5 H11 Z"/><rect x="9.5" y="4.5" width="5" height="14.5" rx="1.5"/><path d="M10.5 9 H13.5"/><path d="M10.5 11.5 H13.5"/><path d="M10.5 14 H13.5"/></g></g>
